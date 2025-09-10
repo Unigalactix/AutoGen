@@ -108,7 +108,7 @@ export const CodeWorkspace: React.FC<CodeWorkspaceProps> = ({ scenario }) => {
             <p className="text-slate-500 mb-2">Simulated Console Output:</p>
             {output.map((line, index) => (
                 <div key={index} className={`p-2 rounded ${line.isExecutionResult ? 'bg-sky-900/30' : 'bg-transparent'}`}>
-                    {line.agent && <span className="font-bold text-indigo-400">{line.agent} > </span>}
+                    {line.agent && <span className="font-bold text-indigo-400">{line.agent} {'>'} </span>}
                     <span className="whitespace-pre-wrap">{line.message}</span>
                     {line.code && (
                         <div className="mt-2 p-2 border border-slate-600 rounded bg-slate-800/50 text-sky-300">
